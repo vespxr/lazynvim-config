@@ -21,7 +21,7 @@ Used by specific plugins:
 
 ## Terminal
 
-Uses [iTerm2](https://iterm2.com/) on macOS, with true color and undercurl support. [See here](https://github.com/vespxr/custom-terminal)
+Uses [iTerm2](https://iterm2.com/) on macOS, with true color and undercurl support. See[here](https://github.com/vespxr/custom-terminal)
 
 ## Plugins
 
